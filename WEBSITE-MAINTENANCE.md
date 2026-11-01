@@ -53,7 +53,9 @@
 - 商品概念图不代表确认库存；规格、供应、数量和交期由报价确认。
 - 法律条款以用户提供内容为准，Terms 来源为用户 DOCX，不随意改写。
 - About 页评价目前为示例内容；应在公开使用真实评价前确认客户授权及真实性。
-- Facebook / Instagram 账号链接尚未提供，当前保留展示文字与图标。
+- Facebook / Instagram 页脚图标及文字已链接到确认账号，点击在新标签页打开（2026-11-01）。
+  - Facebook：https://www.facebook.com/profile.php?id=61595797296958
+  - Instagram：https://www.instagram.com/whenuaprinting/
 
 ## 询价和邮件（修改前必读）
 

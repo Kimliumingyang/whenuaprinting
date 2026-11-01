@@ -77,6 +77,6 @@ For an existing system Chromium, set `CHROMIUM_EXECUTABLE=/path/to/chromium`. Th
 
 Forms POST natively to FormSubmit for `info@whenuaprinting.com`, retaining service verification and automatic customer acknowledgements. No mailbox credentials are stored. Do not replace the native submission with AJAX or disable CAPTCHA without checking the service's acknowledgement requirements. See [CUSTOMER-AUTOREPLY.md](CUSTOMER-AUTOREPLY.md).
 
-Prices are indicative NZD; final specifications, GST, delivery and availability are confirmed by quote. The 22 merchandise images illustrate potential products rather than confirmed stock. Their mapping is recorded in [MERCHANDISE-CATALOGUE.md](MERCHANDISE-CATALOGUE.md). Legal text comes from the supplied policies and Terms DOCX. About-page reviews are labelled sample testimonials pending authentic feedback. Social profile URLs are still awaiting confirmation.
+Prices are indicative NZD; final specifications, GST, delivery and availability are confirmed by quote. The 22 merchandise images illustrate potential products rather than confirmed stock. Their mapping is recorded in [MERCHANDISE-CATALOGUE.md](MERCHANDISE-CATALOGUE.md). Legal text comes from the supplied policies and Terms DOCX. About-page reviews are labelled sample testimonials pending authentic feedback. Footer Facebook and Instagram links use the confirmed Whenua Printing profiles and open in a new tab.
 
 For approved design decisions, image updates, content locations and future handover, read [WEBSITE-MAINTENANCE.md](WEBSITE-MAINTENANCE.md).

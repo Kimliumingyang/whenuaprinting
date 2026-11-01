@@ -19,3 +19,5 @@ Products overview now exists at `products.html`. All top-level Products navigati
 The 22 uploaded Wechat product concepts are now connected to the Products page under Something else, with category filters, search, detail previews and enquiry selection. All original images were visually reviewed; current gallery supersedes the earlier temporary customer-service image. Further Figma refinements can be applied later.
 
 Latest catalogue refinement: the homepage green card now uses the supplied “There’s more we can make / Explore more” design and links to the merchandise section. On Products, the print-essentials heading and square photo cards match the merchandise collection; a pale-green “Let’s explore your idea” sixth card bridges to the custom gallery. The old duplicated top-right callout is removed.
+
+Confirmed social links (2026-11-01): the earlier pending-account notes are resolved. All 14 public-page footers now link Facebook to https://www.facebook.com/profile.php?id=61595797296958 and Instagram to https://www.instagram.com/whenuaprinting/. Both open in a new tab, retaining the original icons and label styling.
